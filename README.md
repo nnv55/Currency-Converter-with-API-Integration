@@ -1,4 +1,6 @@
-# Meridian FX — конвертер валют    FIGMA: https://www.figma.com/design/t8OWDi0Kl7QDNrVgtLn6ic/Untitled?node-id=0-1&t=nxE5OZovU8HddY3E-1
+# Meridian FX — конвертер валют
+
+# FIGMA: https://www.figma.com/design/t8OWDi0Kl7QDNrVgtLn6ic/Untitled?node-id=0-1&t=nxE5OZovU8HddY3E-1
 
 ---
 
@@ -6,7 +8,7 @@
 
 | | |
 |---|---|
-| **Студент** | Нанаев Артур_ |
+| **Студент** | Нанаев Артур |
 | **Учебное заведение** | Колледж Алатоо, г. Бишкек, Кыргызстан |
 | **Группа** | CSC-25 |
 | **Направление** | Компьютерные системы и комплексы |
