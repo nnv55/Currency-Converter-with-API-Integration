@@ -1,6 +1,6 @@
 # Meridian FX — конвертер валют
 
-# Презентация: [text](<Meridian FX — защита проекта.html>)
+# Презентация: [Открыть презентацию](presentation.pdf)
 # Figma: https://www.figma.com/design/t8OWDi0Kl7QDNrVgtLn6ic/Untitled?node-id=0-1&t=nxE5OZovU8HddY3E-1
 
 ---
